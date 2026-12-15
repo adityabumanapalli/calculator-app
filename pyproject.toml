@@ -1,0 +1,17 @@
+[project]
+name = "calculator-app"
+version = "1.0.0"
+description = "A full-stack calculator (FastAPI + SQLite/PostgreSQL + HTML/JS) for learning DevOps"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+# E/W: style errors, F: bugs (unused imports, undefined names), I: import order,
+# B: common bug patterns, UP: modern Python syntax
+select = ["E", "W", "F", "I", "B", "UP"]
