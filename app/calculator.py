@@ -39,7 +39,7 @@ def evaluate(expression: str) -> str:
         raise CalculationError("Expression is empty")
     if len(expression) > MAX_EXPRESSION_LENGTH:
         raise CalculationError(f"Expression is too long (max {MAX_EXPRESSION_LENGTH} characters)")
-
+    expression = expression.replace("^", "**")  # allow 2^3 as a power
     try:
         tree = ast.parse(expression, mode="eval")
     except SyntaxError as exc:
